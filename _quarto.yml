@@ -1,0 +1,36 @@
+project:
+  type: book
+
+book:
+  title: "Metaprogramming in Lean 4"
+  author: "Arthur Paulino, Damiano Testa, Edward Ayers, Evgenia Karunus, Henrik Böving, Jannis Limperg, Siddhartha Gadgil, Siddharth Bhat"
+  chapters:
+    - index.qmd
+    - part: "Main"
+      chapters:
+        - main/01_intro.qmd
+        - main/02_overview.qmd
+        - main/03_expressions.qmd
+        - main/04_metam.qmd
+        - main/05_syntax.qmd
+        - main/06_macros.qmd
+        - main/07_elaboration.qmd
+        - main/08_dsls.qmd
+        - main/09_tactics.qmd
+        - main/10_cheat-sheet.qmd
+    - part: "Extra"
+      chapters:
+        - extra/01_options.qmd
+        - extra/03_pretty-printing.qmd
+    - part: "Solutions"
+      chapters:
+        - solutions/03_expressions.qmd
+        - solutions/04_metam.qmd
+        - solutions/05_syntax.qmd
+        - solutions/07_elaboration.qmd
+        - solutions/09_tactics.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
